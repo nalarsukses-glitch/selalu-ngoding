@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selalu Ngoding - Input dan Output</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <aside>
+        <div class="sidebar-section">PEMBELAJARAN</div>
+                <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Cari materi..."
+            >
+        </div>
+        <ul>
+            <li><a href="index.html" id="link-index"><span class="menu-icon">📘</span> Mengenal Python</a></li>
+            <li><a href="program-pertama.html" id="link-program-pertama"><span class="menu-icon">💻</span> Program Pertama Python</a></li>
+            <li><a href="variabel-tipe-data.html" id="link-variabel-tipe-data"><span class="menu-icon">📊</span> Variabel dan Tipe Data</a></li>
+            <li><a href="input-output.html" id="link-input-output" class="active"><span class="menu-icon">📥</span> Input dan Output</a></li>
+            <li><a href="operator.html" id="link-operator"><span class="menu-icon">🧮</span> Operator</a></li>
+        </ul>
+
+        <div class="sidebar-section">STRUKTUR DATA</div>
+        <ul>
+            <li><a href="percabangan.html" id="link-percabangan"><span class="menu-icon">🌿</span> Percabangan</a></li>
+            <li><a href="perulangan.html" id="link-perulangan"><span class="menu-icon">🔄</span> Perulangan</a></li>
+            <li><a href="string.html" id="link-string"><span class="menu-icon">🔤</span> String</a></li>
+            <li><a href="list.html" id="link-list"><span class="menu-icon">📋</span> List</a></li>
+            <li><a href="tuple.html" id="link-tuple"><span class="menu-icon">🔒</span> Tuple</a></li>
+            <li><a href="set.html" id="link-set"><span class="menu-icon">💎</span> Set</a></li>
+            <li><a href="dictionary.html" id="link-dictionary"><span class="menu-icon">📖</span> Dictionary</a></li>
+        </ul>
+
+        <div class="sidebar-section">ADVANCED</div>
+        <ul>
+            <li><a href="fungsi.html" id="link-fungsi"><span class="menu-icon">🛠️</span> Fungsi</a></li>
+            <li><a href="lambda.html" id="link-lambda"><span class="menu-icon">⚡</span> Lambda</a></li>
+            <li><a href="args-kwargs.html" id="link-args-kwargs"><span class="menu-icon">🌟</span> *args dan **kwargs</a></li>
+        </ul>
+    </aside>
+
+    <div class="content-wrapper">
+        <header>
+            <h1>🐍 Belajar Python Dari Nol</h1>
+            <p>Website pembelajaran Python untuk pemula hingga mahir</p>
+        </header>
+
+        <main>
+            <article>
+                <h1>Input dan Output di Python</h1>
+
+                <section>
+                    <h2>1. Menampilkan Output</h2>
+                    <p>
+                        Seperti yang sudah kita pelajari, kita menggunakan fungsi <code>print()</code> untuk menampilkan data ke layar. Namun, ada cara keren untuk menggabungkan teks biasa dengan nilai dari sebuah variabel, yaitu menggunakan metode <b>F-String</b> (Formatted String Literals).
+                    </p>
+                    <p>
+                        Kamu cukup menambahkan huruf <code>f</code> sebelum tanda petik, lalu masukkan nama variabel di dalam kurung kurawal <code>{}</code>. Cara ini jauh lebih bersih dan mudah dibaca.
+                    </p>
+                    <pre><code>nama = "Andi"
+# Menggunakan F-String untuk menggabungkan teks dan variabel
+print(f"Halo, selamat pagi {nama}!") 
+# Output: Halo, selamat pagi Andi!</code></pre>
+                </section>
+
+                <section>
+                    <h2>2. Menerima Input dari Pengguna</h2>
+                    <p>
+                        Agar program kita bisa berinteraksi dengan pengguna, kita menggunakan fungsi bernama <code>input()</code>. Saat baris kode ini dijalankan, program akan berhenti sejenak dan menunggu pengguna mengetikkan sesuatu lalu menekan tombol <b>Enter</b>.
+                    </p>
+                    <pre><code># Menerima masukan dari keyboard dan menyimpannya ke variabel
+nama_user = input("Masukkan nama kamu: ")
+print(f"Selamat datang, {nama_user}!")</code></pre>
+                </section>
+
+                <section>
+                    <h2>3. Sifat Penting Fungsi input() (Langkah Krusial!)</h2>
+                    <p>
+                        Ada satu hal yang wajib diingat oleh pemula: <b>Fungsi <code>input()</code> akan selalu menghasilkan data bertipe String (teks)</b>. Bahkan jika pengguna memasukkan angka seperti <code>25</code>, Python akan menganggapnya sebagai teks <code>"25"</code>.
+                    </p>
+                    <p>
+                        Jika kamu ingin melakukan operasi matematika (seperti kalkulator), kamu harus mengubah tipe data tersebut secara manual menggunakan fungsi <code>int()</code> or <code>float()</code>. Proses ini disebut <i>Type Casting</i>.
+                    </p>
+                    <pre><code># Contoh yang SALAH (akan terjadi error/hasil tidak sesuai)
+tahun_lahir = input("Masukkan tahun lahirmu: ")
+# umur = 2026 - tahun_lahir <-- Ini ERROR karena angka dikurangi teks
+
+# Contoh yang BENAR (mengubah teks menjadi angka bulat/integer)
+tahun_lahir = int(input("Masukkan tahun lahirmu: "))
+# Diperbarui otomatis menyesuaikan dengan tahun berjalan
+umur = 2026 - tahun_lahir
+print(f"Umur kamu sekarang adalah {umur} tahun.")</code></pre>
+                </section>
+
+                <section>
+                    <h2>Ringkasan</h2>
+                    <ul>
+                        <li>📺 <b>Output Modern:</b> Gunakan <code>print(f"Teks {nama_variabel}")</code> (F-String) agar penggabungan teks dan variabel terlihat rapi.</li>
+                        <li>⌨️ <b>Input Pengguna:</b> Fungsi <code>input()</code> digunakan untuk membaca ketikan dari pengguna lewat keyboard.</li>
+                        <li>⚠️ <b>Aturan String:</b> Hasil dari <code>input()</code> selalu berupa teks. Gunakan <code>int()</code> atau <code>float()</code> jika data tersebut ingin dihitung secara matematis.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Latihan Mandiri</h2>
+                    <p>Coba buat logika kode di kepalamu untuk menjawab tantangan berikut:</p>
+                    
+                    <ol style="margin-bottom: 25px;">
+                        <li>Bagaimana sintaks kode untuk meminta input "Kota Asal" dari pengguna dan menyimpannya ke dalam variabel bernama <code>kota</code>?</li>
+                        <li>Jika kode berupa <code>angka = input("Masukkan angka: ")</code> dijalankan dan pengguna mengetik <code>10</code>, apa hasil dari operasi <code>angka * 2</code>? (Petunjuk: Ingat sifat bawaan tipe data input!).</li>
+                        <li>Bagaimana cara menggabungkan teks "Total belanjaan Anda adalah " dengan variabel <code>total</code> menggunakan metode F-String?</li>
+                    </ol>
+
+                    <details>
+                        <summary style="font-weight: bold; color: var(--secondary); cursor: pointer;">🔑 Lihat Kunci Jawaban</summary>
+                        <div style="margin-top: 15px;">
+                            <ol style="margin-left: 20px; font-size: 14px; color: #4b5563;">
+                                <li>Kodenya adalah: <code>kota = input("Masukkan Kota Asal: ")</code>.</li>
+                                <li>Hasilnya adalah <code>"1010"</code>. Karena bertipe string, tanda bintang (<code>*</code>) bukan melakukan perkalian matematika, melainkan menduplikasi teks tersebut sebanyak dua kali.</li>
+                                <li>Kodenya adalah: <code>print(f"Total belanjaan Anda adalah {total}")</code>.</li>
+                            </ol>
+                        </div>
+                    </details>
+                </section>
+            </article>
+
+            <nav>
+                <button type="button" onclick="location.href='variabel-tipe-data.html'">← Sebelumnya</button>
+                <button type="button" onclick="location.href='operator.html'">Berikutnya →</button>
+            </nav>
+        </main>
+
+        <footer>
+            <p>© 2026 Belajar Python Dari Nol. Built with HTML5 & CSS3.</p>
+        </footer>
+    </div>
+    <script src="CSS/script.js"></script>
+
+</body>
+</html>

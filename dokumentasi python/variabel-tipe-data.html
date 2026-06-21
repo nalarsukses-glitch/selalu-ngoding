@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selalu Ngoding - Variabel dan Tipe Data</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <aside>
+        <div class="sidebar-section">PEMBELAJARAN</div>
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Cari materi..."
+            >
+        </div>
+        <ul>
+            <li><a href="index.html" id="link-index"><span class="menu-icon">📘</span> Mengenal Python</a></li>
+            <li><a href="program-pertama.html" id="link-program-pertama"><span class="menu-icon">💻</span> Program Pertama Python</a></li>
+            <li><a href="variabel-tipe-data.html" id="link-variabel-tipe-data" class="active"><span class="menu-icon">📊</span> Variabel dan Tipe Data</a></li>
+            <li><a href="input-output.html" id="link-input-output"><span class="menu-icon">📥</span> Input dan Output</a></li>
+            <li><a href="operator.html" id="link-operator"><span class="menu-icon">🧮</span> Operator</a></li>
+        </ul>
+
+        <div class="sidebar-section">STRUKTUR DATA</div>
+        <ul>
+            <li><a href="percabangan.html" id="link-percabangan"><span class="menu-icon">🌿</span> Percabangan</a></li>
+            <li><a href="perulangan.html" id="link-perulangan"><span class="menu-icon">🔄</span> Perulangan</a></li>
+            <li><a href="string.html" id="link-string"><span class="menu-icon">🔤</span> String</a></li>
+            <li><a href="list.html" id="link-list"><span class="menu-icon">📋</span> List</a></li>
+            <li><a href="tuple.html" id="link-tuple"><span class="menu-icon">🔒</span> Tuple</a></li>
+            <li><a href="set.html" id="link-set"><span class="menu-icon">💎</span> Set</a></li>
+            <li><a href="dictionary.html" id="link-dictionary"><span class="menu-icon">📖</span> Dictionary</a></li>
+        </ul>
+
+        <div class="sidebar-section">ADVANCED</div>
+        <ul>
+            <li><a href="fungsi.html" id="link-fungsi"><span class="menu-icon">🛠️</span> Fungsi</a></li>
+            <li><a href="lambda.html" id="link-lambda"><span class="menu-icon">⚡</span> Lambda</a></li>
+            <li><a href="args-kwargs.html" id="link-args-kwargs"><span class="menu-icon">🌟</span> *args dan **kwargs</a></li>
+        </ul>
+    </aside>
+
+    <div class="content-wrapper">
+        <header>
+            <h1>🐍 Belajar Python Dari Nol</h1>
+            <p>Website pembelajaran Python untuk pemula hingga mahir</p>
+        </header>
+
+        <main>
+            <article>
+                <h1>Variabel dan Tipe Data</h1>
+
+                <section>
+                    <h2>1. Apa Itu Variabel?</h2>
+                    <p>
+                        Bayangkan <b>variabel</b> sebagai sebuah kotak penyimpanan di dalam memori komputer. Kamu bisa memasukkan data (seperti teks atau angka) ke dalam kotak tersebut, memberi nama pada kotaknya, dan mengambil atau mengubah isinya kapan saja di dalam program.
+                    </p>
+                    <p>
+                        Di Python, kita membuat variabel cukup dengan menuliskan namanya, diikuti tanda sama dengan (<code>=</code>), lalu nilainya. Proses ini disebut <i>assignment</i>. Berbeda dengan bahasa pemrograman lain, kamu tidak perlu mendeklarasikan tipe datanya secara manual.
+                    </p>
+                    <pre><code># Membuat variabel bernama 'nama' dan 'umur'
+nama = "Budi"
+umur = 19
+
+# Memanggil variabel menggunakan print()
+print(nama)
+print(umur)</code></pre>
+                </section>
+
+                <section>
+                    <h2>2. Aturan Penamaan Variabel</h2>
+                    <p>Kamu bebas memberi nama variabel, tetapi wajib mematuhi aturan berikut agar program tidak mengalami <i>error</i>:</p>
+                    <ul>
+                        <li>Hanya boleh diawali oleh <b>huruf</b> atau <b>garis bawah/underscore</b> (<code>_</code>). Tidak boleh diawali oleh angka.</li>
+                        <li>Hanya boleh mengandung karakter alfanumerik dan underscore (A-Z, 0-9, dan <code>_</code>).</li>
+                        <li>Tidak boleh menggunakan spasi. Gunakan underscore sebagai pengganti spasi (contoh: <code>nama_lengkap</code>).</li>
+                        <li>Bersifat <i>case-sensitive</i> (<code>umur</code>, <code>Umur</code>, dan <code>UMUR</code> adalah tiga variabel yang berbeda).</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>3. Tipe Data Dasar Python</h2>
+                    <p>Setiap data yang dimasukkan ke dalam variabel memiliki tipe yang berbeda-beda. Berikut adalah 4 tipe data dasar yang paling sering digunakan:</p>
+                    
+                    <table style="width:100%; border-collapse: collapse; margin-top: 15px; margin-bottom: 15px;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--border); text-align: left;">
+                                <th style="padding: 10px;">Tipe Data</th>
+                                <th style="padding: 10px;">Kata Kunci</th>
+                                <th style="padding: 10px;">Penjelasan</th>
+                                <th style="padding: 10px;">Contoh</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 10px;"><b>String</b></td>
+                                <td style="padding: 10px;"><code>str</code></td>
+                                <td style="padding: 10px;">Teks (harus dibungkus tanda petik)</td>
+                                <td style="padding: 10px;"><code>"Halo Dunia"</code></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 10px;"><b>Integer</b></td>
+                                <td style="padding: 10px;"><code>int</code></td>
+                                <td style="padding: 10px;">Angka bulat (positif/negatif)</td>
+                                <td style="padding: 10px;"><code>25</code>, <code>-5</code></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 10px;"><b>Float</b></td>
+                                <td style="padding: 10px;"><code>float</code></td>
+                                <td style="padding: 10px;">Angka desimal (menggunakan titik)</td>
+                                <td style="padding: 10px;"><code>3.14</code>, <code>0.5</code></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 10px;"><b>Boolean</b></td>
+                                <td style="padding: 10px;"><code>bool</code></td>
+                                <td style="padding: 10px;">Logika benar (True) atau salah (False)</td>
+                                <td style="padding: 10px;"><code>True</code>, <code>False</code></td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <p>Untuk mengecek tipe data dari suatu variabel secara otomatis, kamu bisa menggunakan fungsi bawaan <code>type()</code>:</p>
+                    <pre><code>x = 10
+print(type(x))  # Output: &lt;class 'int'&gt;</code></pre>
+                </section>
+
+                <section>
+                    <h2>Ringkasan</h2>
+                    <ul>
+                        <li>📦 <b>Variabel:</b> Wadah penyimpanan data di memori komputer yang isinya bisa berubah-ubah.</li>
+                        <li>🏷️ <b>Aturan Utama:</b> Nama variabel tidak boleh diawali angka dan tidak boleh menggunakan spasi.</li>
+                        <li>📊 <b>Tipe Data Dasar:</b> Terdiri dari <code>str</code> (teks), <code>int</code> (angka bulat), <code>float</code> (angka desimal), dan <code>bool</code> (True/False).</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Latihan Mandiri</h2>
+                    <p>Yuk, coba tebak dan analisis soal di bawah ini untuk menguji pemahamanmu:</p>
+                    
+                    <ol style="margin-bottom: 25px;">
+                        <li>Dari nama variabel berikut, mana yang <b>salah/invalid</b>? <br> <code>nama_pengguna</code>, <code>1_nomor_hp</code>, <code>_alamat</code>, <code>total harga</code>.</li>
+                        <li>Jika kita memiliki variabel <code>nilai = "90"</code>, apa tipe data dari variabel tersebut?</li>
+                        <li>Bagaimana cara mengetahui tipe data dari sebuah variabel secara otomatis melalui kode program?</li>
+                    </ol>
+
+                    <details>
+                        <summary style="font-weight: bold; color: var(--secondary); cursor: pointer;">🔑 Lihat Kunci Jawaban</summary>
+                        <div style="margin-top: 15px;">
+                            <ol style="margin-left: 20px; font-size: 14px; color: #4b5563;">
+                                <li>Variabel yang salah adalah <code>1_nomor_hp</code> (karena diawali angka) dan <code>total harga</code> (karena menggunakan spasi).</li>
+                                <li>Tipe datanya adalah <b>String (str)</b>, karena nilainya dibungkus oleh tanda petik, meskipun karakter di dalamnya berupa angka.</li>
+                                <li>Menggunakan fungsi <code>type()</code>, contohnya: <code>print(type(nama_variabel))</code>.</li>
+                            </ol>
+                        </div>
+                    </details>
+                </section>
+            </article>
+
+            <nav>
+                <button type="button" onclick="location.href='program-pertama.html'">← Sebelumnya</button>
+                <button type="button" onclick="location.href='input-output.html'">Berikutnya →</button>
+            </nav>
+        </main>
+
+        <footer>
+            <p>© 2026 Belajar Python Dari Nol. Built with HTML5 & CSS3.</p>
+        </footer>
+    </div>
+    <script src="CSS/script.js"></script>
+
+</body>
+</html>

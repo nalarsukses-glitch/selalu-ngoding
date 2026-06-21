@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selalu Ngoding - Operator Python</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <aside>
+        <div class="sidebar-section">PEMBELAJARAN</div>
+                <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Cari materi..."
+            >
+        </div>
+        <ul>
+            <li><a href="index.html" id="link-index"><span class="menu-icon">📘</span> Mengenal Python</a></li>
+            <li><a href="program-pertama.html" id="link-program-pertama"><span class="menu-icon">💻</span> Program Pertama Python</a></li>
+            <li><a href="variabel-tipe-data.html" id="link-variabel-tipe-data"><span class="menu-icon">📊</span> Variabel dan Tipe Data</a></li>
+            <li><a href="input-output.html" id="link-input-output"><span class="menu-icon">📥</span> Input dan Output</a></li>
+            <li><a href="operator.html" id="link-operator" class="active"><span class="menu-icon">🧮</span> Operator</a></li>
+        </ul>
+
+        <div class="sidebar-section">STRUKTUR DATA</div>
+        <ul>
+            <li><a href="percabangan.html" id="link-percabangan"><span class="menu-icon">🌿</span> Percabangan</a></li>
+            <li><a href="perulangan.html" id="link-perulangan"><span class="menu-icon">🔄</span> Perulangan</a></li>
+            <li><a href="string.html" id="link-string"><span class="menu-icon">🔤</span> String</a></li>
+            <li><a href="list.html" id="link-list"><span class="menu-icon">📋</span> List</a></li>
+            <li><a href="tuple.html" id="link-tuple"><span class="menu-icon">🔒</span> Tuple</a></li>
+            <li><a href="set.html" id="link-set"><span class="menu-icon">💎</span> Set</a></li>
+            <li><a href="dictionary.html" id="link-dictionary"><span class="menu-icon">📖</span> Dictionary</a></li>
+        </ul>
+
+        <div class="sidebar-section">ADVANCED</div>
+        <ul>
+            <li><a href="fungsi.html" id="link-fungsi"><span class="menu-icon">🛠️</span> Fungsi</a></li>
+            <li><a href="lambda.html" id="link-lambda"><span class="menu-icon">⚡</span> Lambda</a></li>
+            <li><a href="args-kwargs.html" id="link-args-kwargs"><span class="menu-icon">🌟</span> *args dan **kwargs</a></li>
+        </ul>
+    </aside>
+
+    <div class="content-wrapper">
+        <header>
+            <h1>🐍 Belajar Python Dari Nol</h1>
+            <p>Website pembelajaran Python untuk pemula hingga mahir</p>
+        </header>
+
+        <main>
+            <article>
+                <h1>Operator di Python</h1>
+
+                <section>
+                    <h2>1. Operator Aritmatika (Matematika)</h2>
+                    <p>
+                        Operator aritmatika digunakan untuk melakukan operasi matematika standar seperti penjumlahan, perkalian, atau pembagian. Di Python, ada beberapa operator unik yang mungkin sedikit berbeda dengan matematika sekolah:
+                    </p>
+                    
+                    <table style="width:100%; border-collapse: collapse; margin-top: 15px; margin-bottom: 15px;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--border); text-align: left;">
+                                <th style="padding: 10px;">Operator</th>
+                                <th style="padding: 10px;">Simbol</th>
+                                <th style="padding: 10px;">Penjelasan</th>
+                                <th style="padding: 10px;">Contoh (a = 10, b = 3)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 10px;">Penjumlahan</td>
+                                <td style="padding: 10px;"><code>+</code></td>
+                                <td style="padding: 10px;">Menambahkan dua nilai</td>
+                                <td style="padding: 10px;"><code>a + b</code> hasil: <code>13</code></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 10px;">Pengurangan</td>
+                                <td style="padding: 10px;"><code>-</code></td>
+                                <td style="padding: 10px;">Mengurangi nilai kiri dengan kanan</td>
+                                <td style="padding: 10px;"><code>a - b</code> hasil: <code>7</code></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 10px;">Perkalian</td>
+                                <td style="padding: 10px;"><code>*</code></td>
+                                <td style="padding: 10px;">Mengalikan dua nilai</td>
+                                <td style="padding: 10px;"><code>a * b</code> hasil: <code>30</code></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 10px;">Pembagian</td>
+                                <td style="padding: 10px;"><code>/</code></td>
+                                <td style="padding: 10px;">Membagi nilai (hasil selalu float/desimal)</td>
+                                <td style="padding: 10px;"><code>a / b</code> hasil: <code>3.3333...</code></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 10px;"><b>Modulus</b></td>
+                                <td style="padding: 10px;"><code>%</code></td>
+                                <td style="padding: 10px;">Sisa hasil pembagian</td>
+                                <td style="padding: 10px;"><code>a % b</code> hasil: <code>1</code> <i>(karena 10 dibagi 3 sisa 1)</i></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 10px;"><b>Perpangkatan</b></td>
+                                <td style="padding: 10px;"><code>**</code></td>
+                                <td style="padding: 10px;">Memangkatkan bilangan (a pangkat b)</td>
+                                <td style="padding: 10px;"><code>a ** b</code> hasil: <code>1000</code> <i>(10³)</i></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td style="padding: 10px;"><b>Floor Division</b></td>
+                                <td style="padding: 10px;"><code>//</code></td>
+                                <td style="padding: 10px;">Pembagian bulat (menghilangkan angka desimal)</td>
+                                <td style="padding: 10px;"><code>a // b</code> hasil: <code>3</code></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section>
+                    <h2>2. Operator Perbandingan</h2>
+                    <p>
+                        Operator perbandingan digunakan untuk membandingkan dua nilai. Hasil dari perbandingan ini akan selalu berupa nilai logika boolean, yaitu <code>True</code> atau <code>False</code>.
+                    </p>
+                    <ul>
+                        <li><code>==</code> Sama dengan (contoh: <code>5 == 5</code> menghasilkan <code>True</code>)</li>
+                        <li><code>!=</code> Tidak sama dengan (contoh: <code>5 != 3</code> menghasilkan <code>True</code>)</li>
+                        <li><code>&gt;</code> Lebih besar dari</li>
+                        <li><code>&lt;</code> Lebih kecil dari</li>
+                        <li><code>&gt;=</code> Lebih besar atau sama dengan</li>
+                        <li><code>&lt;=</code> Lebih kecil atau sama dengan</li>
+                    </ul>
+                    <p><i>Catatan: Hati-hati tertukar antara satu tanda sama dengan (<code>=</code>) untuk mengisi variabel, dengan dua tanda sama dengan (<code>==</code>) untuk membandingkan nilai!</i></p>
+                </section>
+
+                <section>
+                    <h2>3. Operator Logika</h2>
+                    <p>
+                        Operator logika digunakan untuk menghubungkan dua atau lebih kondisi perbandingan. Python menggunakan kata bahasa Inggris langsung yang membuatnya sangat mudah dibaca:
+                    </p>
+                    <ul>
+                        <li><b><code>and</code></b> : Menghasilkan <code>True</code> jika <b>semua</b> kondisi bernilai benar.</li>
+                        <li><b><code>or</code></b> : Menghasilkan <code>True</code> jika <b>salah satu</b> kondisi saja sudah bernilai benar.</li>
+                        <li><b><code>not</code></b> : Membalikkan hasil logika (<code>True</code> menjadi <code>False</code>, dan sebaliknya).</li>
+                    </ul>
+                    <pre><code>x = 5
+# Mengecek apakah x lebih besar dari 2 DAN kurang dari 10
+print(x &gt; 2 and x &lt; 10) # Output: True</code></pre>
+                </section>
+
+                <section>
+                    <h2>Ringkasan</h2>
+                    <ul>
+                        <li>🔢 <b>Aritmatika Unik:</b> Python punya operator <code>%</code> (Sisa bagi), <code>**</code> (Pangkat), dan <code>//</code> (Pembagian bulat).</li>
+                        <li>⚖️ <b>Perbandingan:</b> Digunakan untuk menghasilkan keputusan <code>True</code> atau <code>False</code>. Gunakan <code>==</code> untuk mengecek kesamaan.</li>
+                        <li>🧠 <b>Logika:</b> Keyword <code>and</code>, <code>or</code>, dan <code>not</code> mempermudah penyusunan logika kompleks yang mirip bahasa manusia.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Latihan Mandiri</h2>
+                    <p>Uji kemampuan analisismu dengan menjawab pertanyaan logika berikut:</p>
+                    
+                    <ol style="margin-bottom: 25px;">
+                        <li>Berapakah hasil dari operasi matematika <code>17 // 5</code> dan <code>17 % 5</code> di Python?</li>
+                        <li>Jika <code>a = True</code> dan <code>b = False</code>, apa hasil akhir dari operasi logika <code>a and not b</code>?</li>
+                        <li>Apa perbedaan mendasar kegunaan antara operator <code>=</code> dengan <code>==</code>?</li>
+                    </ol>
+
+                    <details>
+                        <summary style="font-weight: bold; color: var(--secondary); cursor: pointer;">🔑 Lihat Kunci Jawaban</summary>
+                        <div style="margin-top: 15px;">
+                            <ol style="margin-left: 20px; font-size: 14px; color: #4b5563;">
+                                <li><code>17 // 5</code> hasilnya <b>3</b> (pembagian bulat), sedangkan <code>17 % 5</code> hasilnya <b>2</b> (sisa bagi, karena 5 x 3 = 15, sisa 2 menuju 17).</li>
+                                <li>Hasilnya adalah <b>True</b>. Karena <code>not b</code> mengubah nilai `b` menjadi <code>True</code>. Sehingga operasinya menjadi <code>True and True</code> yang menghasilkan nilai <code>True</code>.</li>
+                                <li>Operator <code>=</code> bertugas untuk memasukkan data ke dalam variabel (*assignment*), sedangkan <code>==</code> bertugas membandingkan apakah dua nilai itu sama atau tidak (*comparison*).</li>
+                            </ol>
+                        </div>
+                    </details>
+                </section>
+            </article>
+
+            <nav>
+                <button type="button" onclick="location.href='input-output.html'">← Sebelumnya</button>
+                <button type="button" onclick="location.href='percabangan.html'">Berikutnya →</button>
+            </nav>
+        </main>
+
+        <footer>
+            <p>© 2026 Belajar Python Dari Nol. Built with HTML5 & CSS3.</p>
+        </footer>
+    </div>
+    <script src="CSS/script.js"></script>
+
+</body>
+</html>

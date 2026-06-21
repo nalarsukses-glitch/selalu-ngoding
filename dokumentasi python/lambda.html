@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selalu Ngoding - Lambda Python</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <aside>
+        <div class="sidebar-section">PEMBELAJARAN</div>
+                <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Cari materi..."
+            >
+        </div>
+        <ul>
+            <li><a href="index.html" id="link-index"><span class="menu-icon">📘</span> Mengenal Python</a></li>
+            <li><a href="program-pertama.html" id="link-program-pertama"><span class="menu-icon">💻</span> Program Pertama Python</a></li>
+            <li><a href="variabel-tipe-data.html" id="link-variabel-tipe-data"><span class="menu-icon">📊</span> Variabel dan Tipe Data</a></li>
+            <li><a href="input-output.html" id="link-input-output"><span class="menu-icon">📥</span> Input dan Output</a></li>
+            <li><a href="operator.html" id="link-operator"><span class="menu-icon">🧮</span> Operator</a></li>
+        </ul>
+
+        <div class="sidebar-section">STRUKTUR DATA</div>
+        <ul>
+            <li><a href="percabangan.html" id="link-percabangan"><span class="menu-icon">🌿</span> Percabangan</a></li>
+            <li><a href="perulangan.html" id="link-perulangan"><span class="menu-icon">🔄</span> Perulangan</a></li>
+            <li><a href="string.html" id="link-string"><span class="menu-icon">🔤</span> String</a></li>
+            <li><a href="list.html" id="link-list"><span class="menu-icon">📋</span> List</a></li>
+            <li><a href="tuple.html" id="link-tuple"><span class="menu-icon">🔒</span> Tuple</a></li>
+            <li><a href="set.html" id="link-set"><span class="menu-icon">💎</span> Set</a></li>
+            <li><a href="dictionary.html" id="link-dictionary"><span class="menu-icon">📖</span> Dictionary</a></li>
+        </ul>
+
+        <div class="sidebar-section">ADVANCED</div>
+        <ul>
+            <li><a href="fungsi.html" id="link-fungsi"><span class="menu-icon">🛠️</span> Fungsi</a></li>
+            <li><a href="lambda.html" id="link-lambda" class="active"><span class="menu-icon">⚡</span> Lambda</a></li>
+            <li><a href="args-kwargs.html" id="link-args-kwargs"><span class="menu-icon">🌟</span> *args dan **kwargs</a></li>
+        </ul>
+    </aside>
+
+    <div class="content-wrapper">
+        <header>
+            <h1>🐍 Belajar Python Dari Nol</h1>
+            <p>Website pembelajaran Python untuk pemula hingga mahir</p>
+        </header>
+
+        <main>
+            <article>
+                <h1>Fungsi Lambda (Anonymous Function) di Python</h1>
+
+                <section>
+                    <h2>1. Apa itu Fungsi Lambda?</h2>
+                    <p>
+                        <b>Fungsi Lambda</b> adalah sebuah fungsi kecil yang tidak memiliki nama (*anonymous function*). Jika fungsi biasa dideklarasikan menggunakan kata kunci <code>def</code> dan membutuhkan beberapa baris kode, fungsi Lambda bisa ditulis hanya dalam **satu baris** menggunakan kata kunci <code>lambda</code>.
+                    </p>
+                    <p>Sintaksis dasar penulisan Lambda sangat sederhana:</p>
+                    <pre><code>nama_fungsi = lambda arguments: expression</code></pre>
+                    <p>
+                        Fungsi Lambda bisa menerima banyak parameter/argumen, tetapi **hanya boleh memiliki satu baris ekspresi atau perhitungan logika**. Hasil dari ekspresi tersebut akan otomatis dikembalikan (*auto-return*) tanpa perlu menulis kata kunci <code>return</code> secara manual.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>2. Perbandingan Fungsi Biasa vs Fungsi Lambda</h2>
+                    <p>Mari kita lihat perbandingan kode untuk membuat fungsi perkalian matematika sederhana antara metode biasa dengan metode Lambda:</p>
+
+                    <h3>Menggunakan Fungsi Biasa (`def`):</h3>
+                    <pre><code>def kali_dua(x):
+    return x * 2
+
+print(kali_dua(5)) # Output: 10</code></pre>
+
+                    <h3>Menggunakan Fungsi Lambda:</h3>
+                    <pre><code># Lebih ringkas dan bersih dalam satu baris
+kali_dua_lambda = lambda x: x * 2
+
+print(kali_dua_lambda(5)) # Output: 10</code></pre>
+                </section>
+
+                <section>
+                    <h2>3. Kapan Sebaiknya Menggunakan Lambda?</h2>
+                    <p>
+                        Sebagai aturan praktis di dunia pemrograman, Lambda digunakan untuk operasi satu kali pakai yang sangat sederhana. Lambda sangat powerfull jika dikombinasikan dengan fungsi bawaan tingkat tinggi seperti <code>filter()</code> atau <code>map()</code> untuk mengolah data koleksi (List) secara kilat.
+                    </p>
+                    <pre><code>angka = [1, 2, 3, 4, 5, 6]
+
+# Mengambil angka genap saja menggunakan filter dan lambda
+angka_genap = list(filter(lambda x: x % 2 == 0, angka))
+print(angka_genap)  # Output: [2, 4, 6]</code></pre>
+                </section>
+
+                <section>
+                    <h2>Ringkasan</h2>
+                    <ul>
+                        <li>⚡ <b>Fungsi Kilat:</b> Digunakan untuk membuat logika fungsi satu baris yang bersifat anonim/tanpa nama.</li>
+                        <li>📥 <b>Tanpa Return:</b> Tidak memerlukan kata kunci <code>return</code> karena ekspresi hasilnya langsung dikembalikan otomatis.</li>
+                        <li>🛠️ <b>Fungsi Kombinasi:</b> Sangat ideal dipadukan dengan method pemrosesan array massal seperti <code>map()</code> dan <code>filter()</code>.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Latihan Mandiri</h2>
+                    <p>Uji ketangkasan ngodingmu dengan menganalisis deklarasi satu baris berikut:</p>
+                    
+                    <ol style="margin-bottom: 25px;">
+                        <li>Bagaimanakah bentuk fungsi Lambda yang menerima dua buah parameter (<code>a</code> dan <code>b</code>) untuk menghitung hasil perkalian keduanya?</li>
+                        <li>Sebutkan batasan utama yang dimiliki fungsi Lambda yang membedakannya dari fungsi biasa (<code>def</code>)!</li>
+                        <li>Apakah fungsi Lambda wajib disimpan ke dalam sebuah variabel terlebih dahulu sebelum bisa dijalankan?</li>
+                    </ol>
+
+                    <details>
+                        <summary style="font-weight: bold; color: var(--secondary); cursor: pointer;">🔑 Lihat Kunci Jawaban</summary>
+                        <div style="margin-top: 15px;">
+                            <ol style="margin-left: 20px; font-size: 14px; color: #4b5563;">
+                                <li>Bentuk kodenya adalah: <code>perkalian = lambda a, b: a * b</code>.</li>
+                                <li>Fungsi Lambda hanya boleh berisi satu baris ekspresi matematika/logika saja dan tidak bisa memuat blok kode bercabang yang kompleks atau perulangan multi-baris di dalamnya.</li>
+                                <li><b>Tidak wajib.</b> Fungsi Lambda bisa langsung dieksekusi seketika di tempat (disebut IIFE) atau langsung disisipkan di dalam parameter fungsi lain seperti <code>filter()</code> tanpa perlu disimpan ke variabel.</li>
+                            </ol>
+                        </div>
+                    </details>
+                </section>
+            </article>
+
+            <nav>
+                <button type="button" onclick="location.href='fungsi.html'">← Sebelumnya</button>
+                <button type="button" onclick="location.href='args-kwargs.html'">Berikutnya →</button>
+            </nav>
+        </main>
+
+        <footer>
+            <p>© 2026 Belajar Python Dari Nol. Built with HTML5 & CSS3.</p>
+        </footer>
+    </div>
+    <script src="CSS/script.js"></script>
+
+</body>
+</html>

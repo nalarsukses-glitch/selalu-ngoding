@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selalu Ngoding - Mengenal Python</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <aside>
+        <div class="sidebar-section">PEMBELAJARAN</div>
+                <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Cari materi..."
+            >
+        </div>
+        <ul>
+            <li><a href="index.html" id="link-index" class="active"><span class="menu-icon">📘</span> Mengenal Python</a></li>
+            <li><a href="program-pertama.html" id="link-program-pertama"><span class="menu-icon">💻</span> Program Pertama Python</a></li>
+            <li><a href="variabel-tipe-data.html" id="link-variabel-tipe-data"><span class="menu-icon">📊</span> Variabel dan Tipe Data</a></li>
+            <li><a href="input-output.html" id="link-input-output"><span class="menu-icon">📥</span> Input dan Output</a></li>
+            <li><a href="operator.html" id="link-operator"><span class="menu-icon">🧮</span> Operator</a></li>
+        </ul>
+
+        <div class="sidebar-section">STRUKTUR DATA</div>
+        <ul>
+            <li><a href="percabangan.html" id="link-percabangan"><span class="menu-icon">🌿</span> Percabangan</a></li>
+            <li><a href="perulangan.html" id="link-perulangan"><span class="menu-icon">🔄</span> Perulangan</a></li>
+            <li><a href="string.html" id="link-string"><span class="menu-icon">🔤</span> String</a></li>
+            <li><a href="list.html" id="link-list"><span class="menu-icon">📋</span> List</a></li>
+            <li><a href="tuple.html" id="link-tuple"><span class="menu-icon">🔒</span> Tuple</a></li>
+            <li><a href="set.html" id="link-set"><span class="menu-icon">💎</span> Set</a></li>
+            <li><a href="dictionary.html" id="link-dictionary"><span class="menu-icon">📖</span> Dictionary</a></li>
+        </ul>
+
+        <div class="sidebar-section">ADVANCED</div>
+        <ul>
+            <li><a href="fungsi.html" id="link-fungsi"><span class="menu-icon">🛠️</span> Fungsi</a></li>
+            <li><a href="lambda.html" id="link-lambda"><span class="menu-icon">⚡</span> Lambda</a></li>
+            <li><a href="args-kwargs.html" id="link-args-kwargs"><span class="menu-icon">🌟</span> *args dan **kwargs</a></li>
+        </ul>
+    </aside>
+
+    <div class="content-wrapper">
+        <header>
+            <h1>🐍 Belajar Python Dari Nol</h1>
+            <p>Website pembelajaran Python untuk pemula hingga mahir</p>
+        </header>
+
+        <main>
+            <article>
+                <h1>Mengenal Python</h1>
+
+                <section>
+                    <h2>1. Apa Itu Python?</h2>
+                    <p>
+                        Python adalah bahasa pemrograman tingkat tinggi <i>(high-level language)</i> yang bersifat <i>open-source</i> (gratis) dan bisa dijalankan di berbagai sistem operasi seperti Windows, macOS, dan Linux.
+                    </p>
+                    <p>
+                        Filosofi utama Python adalah keterbacaan kode. Artinya, sintaksis Python dirancang agar sangat bersih, ringkas, dan mirip dengan bahasa Inggris manusia. Berbeda dengan bahasa lain yang penuh dengan titik koma (<code>;</code>) atau kurung kurawal (<code>{}</code>), Python menggunakan spasi atau tab (istilahnya <b>indentation</b>) untuk mengatur blok kodenya.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>2. Sejarah Singkat Python</h2>
+                    <p>
+                        Python diciptakan oleh seorang pemrogram asal Belanda bernama <b>Guido van Rossum</b> pada akhir tahun 1980-an dan pertama kali dirilis secara resmi ke publik pada tahun <b>1991</b>.
+                    </p>
+                    <p>
+                        <b>Fakta Unik:</b> Banyak orang mengira nama "Python" diambil dari nama ular sanca. Padahal, Guido van Rossum menamainya berdasarkan acara komedi televisi favoritnya di BBC pada masa itu, yaitu <i>"Monty Python’s Flying Circus"</i>. Jadi, Python tidak ada hubungannya dengan reptil!
+                    </p>
+                </section>
+
+                <section>
+                    <h2>3. Kelebihan Python</h2>
+                    <p>Mengapa Python begitu populer dan sangat direkomendasikan untuk pemula? Berikut adalah beberapa alasannya:</p>
+                    <ul>
+                        <li><b>Sintaks yang Mudah Dipahami:</b> Kode Python jauh lebih pendek dan intuitif. Sebagai perbandingan, untuk mencetak tulisan "Hello World", Java membutuhkan sekitar 5 baris kode, sedangkan Python hanya butuh 1 baris saja: <code>print("Hello World")</code>.</li>
+                        <li><b>Multiguna (Versatile):</b> Python bisa digunakan untuk berbagai macam hal, mulai dari membuat website, analisis data, hingga kecerdasan buatan.</li>
+                        <li><b>Ekosistem Library yang Raksasa:</b> Python punya ribuan library (kode siap pakai) yang dibuat oleh komunitas dunia, sehingga kamu tidak perlu menulis kode dari nol.</li>
+                        <li><b>Komunitas yang Besar:</b> Karena penggunanya jutaan, mencari solusi atau tutorial saat kamu mengalami kendala <i>(error)</i> sangatlah mudah di internet.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>4. Bidang Penggunaan Python</h2>
+                    <p>Python adalah bahasa yang sangat multiguna. Berikut adalah 4 bidang utama yang paling banyak menggunakan Python di dunia industri saat ini:</p>
+
+                    <h3>1. Web Development (Sisi Server)</h3>
+                    <p>
+                        Meskipun tampilan depan website dibuat dengan HTML dan CSS, Python digunakan untuk membangun <b>sisi belakang (backend)</b>. Tugasnya adalah mengelola basis data dan menghubungkan server.
+                        <br><i>Framework populer: Django dan Flask (digunakan oleh Instagram dan Spotify).</i>
+                    </p>
+
+                    <h3>2. Artificial Intelligence (AI) & Machine Learning</h3>
+                    <p>
+                        Python digunakan untuk melatih komputer agar bisa mengenali wajah, memproses bahasa manusia pada Chatbot, hingga memberikan rekomendasi video pintar seperti di YouTube atau TikTok.
+                        <br><i>Library populer: TensorFlow dan PyTorch.</i>
+                    </p>
+
+                    <h3>3. Data Science & Analytics</h3>
+                    <p>
+                        Python digunakan oleh para ahli data untuk membersihkan data yang berantakan, melakukan perhitungan statistik, dan mengubah tumpukan angka rumit menjadi grafik visual yang mudah dipahami.
+                        <br><i>Library populer: Pandas dan Matplotlib.</i>
+                    </p>
+
+                    <h3>4. Automation & Scripting (Otomasi)</h3>
+                    <p>
+                        Kamu bisa menulis kode pendek di Python untuk memerintahkan komputer melakukan tugas membosankan secara otomatis, seperti menyalin ribuan file Excel atau mendownload banyak foto sekaligus.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>5. Panduan Instalasi Python</h2>
+                    <p>Ikuti langkah-langkah mudah berikut untuk memasang Python di komputer kamu (Windows):</p>
+                    <ol>
+                        <li>Kunjungi situs resmi <b><a href="https://www.python.org" target="_blank">python.org</a></b>, masuk ke menu <b>Downloads</b>, lalu unduh versi terbaru.</li>
+                        <li>Buka file installer <code>.exe</code> yang sudah selesai di-download.</li>
+                        <li><b>Langkah Krusial:</b> Pada bagian bawah jendela pertama installer, pastikan kamu mencentang kotak bertuliskan <b>"Add python.exe to PATH"</b>. Jika bagian ini terlewat, perintah Python tidak akan dikenali oleh komputer.</li>
+                        <li>Klik tombol <b>Install Now</b>, lalu tunggu hingga muncul tulisan <i>"Setup was successful"</i>.</li>
+                    </ol>
+
+                    <h3>Cara Memverifikasi Instalasi</h3>
+                    <p>Buka <b>Command Prompt (cmd)</b>, ketik perintah di bawah ini lalu tekan <b>Enter</b>:</p>
+                    <pre><code>python --version</code></pre>
+                    <p>Jika berhasil, komputer akan menampilkan versi Python yang kamu gunakan, misalnya: <code style="color: var(--secondary);">Python 3.12.x</code>.</p>
+                </section>
+
+                <section>
+                    <h2>Ringkasan</h2>
+                    <p>Sebelum melanjutkan ke materi berikutnya, mari kita ingat kembali poin-poin penting mengenai Python:</p>
+                    <ul>
+                        <li>✨ <b>Mudah Dipelajari:</b> Memiliki sintaksis yang bersih, ringkas, dan mirip bahasa Inggris, menjadikannya bahasa terbaik untuk pemula.</li>
+                        <li>🧠 <b>Filosofi Spasi:</b> Python tidak menggunakan tanda kurung kurawal atau titik koma, melainkan mengandalkan <i>indentation</i> (spasi/tab) untuk mengatur struktur kodenya.</li>
+                        <li>📜 <b>Sejarah Singkat:</b> Diciptakan oleh Guido van Rossum dan dirilis pertama kali pada tahun 1991.</li>
+                        <li>🚀 <b>Multiguna:</b> Dominan di berbagai bidang teknologi modern seperti Web Dev, AI, Data Science, dan Otomasi.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Latihan Mandiri</h2>
+                    <p>Uji pemahaman kamu mengenai materi di atas dengan menjawab pertanyaan-pertanyaan berikut:</p>
+                    <ol style="margin-bottom: 25px;">
+                        <li>Siapa nama pencipta bahasa pemrograman Python dan apa cerita unik di balik nama tersebut?</li>
+                        <li>Pada tahun berapa Python pertama kali dirilis secara resmi ke publik?</li>
+                        <li>Sebutkan 3 kelebihan utama Python yang membuatnya sangat populer di kalangan pemula!</li>
+                        <li>Sebutkan 4 bidang industri teknologi yang saat ini sangat bergantung pada penggunaan Python!</li>
+                        <li>Apa dampak yang terjadi jika kita lupa mencentang opsi <b>"Add Python to PATH"</b> saat proses instalasi di Windows?</li>
+                    </ol>
+
+                    <details>
+                        <summary style="font-weight: bold; color: var(--secondary); cursor: pointer;">🔑 Lihat Kunci Jawaban</summary>
+                        <div style="margin-top: 15px;">
+                            <ol style="margin-left: 20px; font-size: 14px; color: #4b5563;">
+                                <li><b>Guido van Rossum.</b> Namanya diambil dari acara komedi BBC favoritnya, yaitu <i>"Monty Python’s Flying Circus"</i>, bukan dari nama ular.</li>
+                                <li>Python dirilis resmi pertama kali pada tahun <b>1991</b>.</li>
+                                <li>Sintaksisnya ringkas/mudah dipahami, memiliki ekosistem library yang raksasa, dan bersifat multiguna <i>(versatile)</i>.</li>
+                                <li>Web Development (Backend), Artificial Intelligence (AI), Data Science, dan Automation (Otomasi).</li>
+                                <li>Perintah <code>python</code> tidak akan dikenali oleh Terminal/Command Prompt (muncul error <i>'python is not recognized'</i>) karena jalurnya belum terdaftar di sistem.</li>
+                            </ol>
+                        </div>
+                    </details>
+                </section>
+            </article>
+
+            <nav>
+                <button type="button" disabled style="opacity: 0.5; cursor: not-allowed;">← Sebelumnya</button>
+                <button type="button" onclick="location.href='program-pertama.html'">Berikutnya →</button>
+            </nav>
+        </main>
+
+        <footer>
+            <p>© 2026 Belajar Python Dari Nol. Built with HTML5 & CSS3.</p>
+        </footer>
+    </div>
+    <script src="CSS/script.js"></script>
+
+</body>
+</html>
